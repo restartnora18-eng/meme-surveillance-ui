@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>机会与模拟盘 · Meme Surveillance</title>
+  <link rel="stylesheet" href="./terminal.css">
+  <link rel="stylesheet" href="./opportunities.css">
+  <script src="./paper-account.js" defer></script>
+  <script src="./equity-chart.js" defer></script>
+  <script src="./opportunities.js" defer></script>
+</head>
+<body class="opportunities">
+  <div class="shell">
+    <nav class="rail" aria-label="主导航">
+      <div class="brand">MS<span>●</span></div>
+      <a class="nav nav-link" href="./index.html" title="总览" aria-label="总览">⌂</a>
+      <a class="nav nav-link active" href="./opportunities.html" title="机会与模拟盘" aria-label="机会与模拟盘" aria-current="page">▤</a>
+    </nav>
+    <main class="workspace">
+      <header class="top opportunity-top">
+        <div class="title"><b>MEME SURVEILLANCE</b><small>链上情报量化终端</small></div>
+        <h1>机会与模拟盘</h1>
+        <div class="local-controls">
+          <span id="feedStatus" role="status">数据源待接入</span>
+          <button id="resetFilters" type="button">重置筛选</button>
+        </div>
+      </header>
+      <div class="opportunity-board">
+        <section class="panel opportunity-panel" aria-labelledby="potentialTitle">
+          <div class="panel-head">
+            <h2 id="potentialTitle">潜力 Meme 币榜单</h2>
+            <span id="potentialStatus" class="signal"></span>
+          </div>
+          <div class="op-panel-tools">
+            <input id="potentialSearch" type="search" aria-label="搜索代币" placeholder="搜索名称、符号或 CA">
+            <select id="potentialSort" aria-label="代币排序">
+              <option value="score">评分从高到低</option>
+              <option value="time">最近发现优先</option>
+            </select>
+          </div>
+          <div class="op-table-scroll" tabindex="0" aria-label="潜力币榜单表格">
+            <table>
+              <thead><tr><th>排名</th><th>代币名称</th><th>评分</th><th>CA 地址</th><th>创建者</th><th>发现时间</th><th>状态</th></tr></thead>
+              <tbody id="potentialRows"><tr><td class="op-empty" colspan="7">潜力币数据待接入</td></tr></tbody>
+            </table>
+          </div>
+          <div class="op-pagination">
+            <button id="prevPage" type="button" disabled>上一页</button>
+            <span id="potentialCount"></span>
+            <button id="nextPage" type="button" disabled>下一页</button>
+          </div>
+        </section>
+
+        <section class="panel opportunity-panel" aria-labelledby="walletTitle">
+          <div class="panel-head"><h2 id="walletTitle">Smart Money 钱包行为</h2><span id="walletStatus" class="signal">待接入</span></div>
+          <div class="op-panel-tools">
+            <select id="walletSort" aria-label="钱包排序">
+              <option value="time">最近活跃优先</option>
+              <option value="trades">交易次数最多</option>
+              <option value="buy">买入次数最多</option>
+              <option value="sell">卖出次数最多</option>
+            </select>
+          </div>
+          <div class="op-table-scroll" tabindex="0" aria-label="钱包行为表格">
+            <table>
+              <thead><tr><th>钱包名称 / 地址</th><th>买入次数</th><th>卖出次数</th><th>涉及代币</th><th>最近活跃时间</th></tr></thead>
+              <tbody id="walletRows"><tr><td class="op-empty" colspan="5">聪明钱包行为数据待接入</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel opportunity-panel account-history" aria-labelledby="paperTitle">
+          <div class="panel-head"><h2 id="paperTitle">虚拟盘资金变化</h2><span class="muted">模拟账户待接入</span></div>
+          <dl class="op-account" id="accountMetrics"></dl>
+          <div class="op-panel-tools chart-tools">
+            <span>账户总资产</span>
+            <select id="equityRange" aria-label="资金曲线时间区间">
+              <option value="all">全部时间</option>
+              <option value="1">近 24 小时</option>
+              <option value="7">近 7 天</option>
+              <option value="30">近 30 天</option>
+            </select>
+          </div>
+          <figure class="equity-chart" id="equityFigure">
+            <canvas id="equityChart" role="img" aria-label="账户总资产随时间变化" aria-describedby="equityCaption" hidden></canvas>
+            <figcaption id="equityCaption" class="op-empty"></figcaption>
+          </figure>
+        </section>
+
+        <section class="panel opportunity-panel" aria-labelledby="pnlTitle">
+          <div class="panel-head"><h2 id="pnlTitle">Meme 币交易盈亏记录</h2><span class="muted">模拟成交</span></div>
+          <div class="op-panel-tools pnl-tools">
+            <div class="pnl-views" role="group" aria-label="盈亏记录类型">
+              <button id="openPositions" type="button" aria-pressed="true">持仓中</button>
+              <button id="closedTrades" type="button" aria-pressed="false">已完成交易</button>
+            </div>
+            <select id="pnlSort" aria-label="盈亏记录排序"></select>
+          </div>
+          <div class="op-table-scroll" tabindex="0" aria-label="模拟交易盈亏表格">
+            <table>
+              <thead id="pnlHead"></thead>
+              <tbody id="pnlRows"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+      <footer><span><a href="./index.html">返回终端</a></span><span>模拟交易待接入</span></footer>
+    </main>
+  </div>
+</body>
+</html>

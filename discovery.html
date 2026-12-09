@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>新币发现 · Meme Surveillance</title>
+  <link rel="stylesheet" href="./terminal.css">
+  <script defer src="./terminal.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <nav class="rail" aria-label="主导航">
+      <div class="brand">MS<span>●</span></div>
+      <a class="nav nav-link" href="./index.html" aria-label="总览" title="总览">⌂</a>
+      <a class="nav nav-link active" href="./discovery.html" aria-label="新币发现" title="新币发现" aria-current="page">◎</a>
+      <a class="nav nav-link" href="./creator.html" aria-label="Creator 分析" title="Creator 分析">◈</a>
+      <a class="nav nav-link" href="./market.html" aria-label="行情数据" title="行情数据">⌁</a>
+      <a class="nav nav-link" href="./opportunities.html" aria-label="机会与模拟盘" title="机会与模拟盘">▤</a>
+      <a class="nav nav-link rail-bottom" href="./settings.html" aria-label="系统设置" title="系统设置">⚙</a>
+    </nav>
+    <main class="workspace">
+      <header class="top">
+        <div class="title"><b>MEME SURVEILLANCE</b><small>链上情报量化终端</small></div>
+        <div class="ticker blank-ticker">新币发现 › 分析工作台</div>
+        <div class="clock"><span>数据状态</span><b>待接入</b></div>
+      </header>
+      <div class="board">
+        <section class="panel account">
+          <header class="panel-head"><h2>模拟交易账户</h2><a href="./opportunities.html">查看模拟盘</a></header>
+          <div class="field">初始虚拟资金 <b>—</b></div>
+          <div class="asset">—</div>
+          <div class="asset-sub">账户总资产 <b>—</b></div>
+          <div class="account-grid">
+            <div>可用余额 <b>—</b></div><div>已实现盈亏 <b>—</b></div>
+            <div>未实现盈亏 <b>—</b></div><div>胜率 <b>—</b></div>
+          </div>
+          <div class="mini-chart empty-chart">账户历史待接入</div>
+        </section>
+        <section class="panel trend">
+          <header class="panel-head"><h2>新币发现与资金流</h2><small>时间序列</small></header>
+          <div class="trend-metrics">
+            <div><small>发现代币</small><b>—</b></div><div><small>市场交易池</small><b>—</b></div>
+            <div><small>活跃曲线</small><b>—</b></div><div><small>早期资金流</small><b>—</b></div>
+          </div>
+          <div class="flow-chart empty-chart">资金流数据待接入</div>
+        </section>
+        <section class="panel heat">
+          <header class="panel-head"><h2>代币风险与覆盖分布</h2><small>风险 × 数据覆盖</small></header>
+          <div class="heatmap heat-placeholder" role="img" aria-label="空热力图"></div>
+          <div class="heat-legend">热力图数据待接入</div>
+        </section>
+        <section class="panel network">
+          <header class="panel-head"><h2>实体关系网络</h2><small>待接入</small></header>
+          <div class="network-placeholder empty-chart">Creator · Token · 钱包</div>
+          <div class="graph-tip">实体与关联记录待接入</div>
+        </section>
+        <section class="panel discovery">
+          <header class="panel-head discovery-head">
+            <h1>新币发现 <span id="resultCount" class="muted" aria-live="polite">暂无记录</span></h1>
+            <form class="tools" id="discoveryFilters">
+              <input id="search" type="search" aria-label="搜索代币" placeholder="搜索代币符号">
+              <select id="sort" aria-label="排序"><option>按发现时间排序</option><option>按符号排序</option></select>
+              <select id="filter" aria-label="筛选状态"><option value="">全部状态</option><option>发币曲线活跃</option><option>已有交易池</option></select>
+              <button type="reset">重置</button>
+            </form>
+          </header>
+          <div class="table-wrap" tabindex="0" aria-label="新币发现列表">
+            <table>
+              <thead><tr><th>代币</th><th>CA 地址</th><th>发现时间</th><th>创建者</th><th>曲线状态</th><th>DEX</th><th>价格</th><th>流动性</th><th>24 小时成交量</th><th>买入 / 卖出</th><th>Smart Money</th><th>潜力评估</th></tr></thead>
+              <tbody><tr><td colspan="12" class="empty" id="discoveryEmpty">新币发现数据待接入。</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+        <section class="panel detail">
+          <header class="panel-head"><h2>Token 情报详情</h2><a href="./token.html">打开详情框架</a></header>
+          <div class="detail-body">
+            <p class="empty">代币详情待接入</p>
+            <div class="detail-grid">
+              <div><small>价格</small><b>—</b></div><div><small>观测时间</small><b>—</b></div>
+              <div><small>创建者</small><b>—</b></div><div><small>流动性</small><b>—</b></div>
+            </div>
+          </div>
+        </section>
+        <section class="panel bottom latest">
+          <header class="panel-head"><h2>最新发现</h2></header><div class="compact-list empty">暂无发现记录</div>
+        </section>
+        <section class="panel bottom creator">
+          <header class="panel-head"><h2>Creator 历史发行</h2><a href="./creator.html">查看分析</a></header>
+          <div class="compact-list empty">暂无已验证关联</div>
+        </section>
+        <section class="panel bottom smart">
+          <header class="panel-head"><h2>Smart Money 交易</h2><a href="./wallets.html">查看钱包</a></header>
+          <div class="compact-list empty">暂无关联交易记录</div>
+        </section>
+        <section class="panel bottom positions">
+          <header class="panel-head"><h2>模拟持仓</h2></header><div class="compact-list empty">暂无模拟持仓</div>
+        </section>
+        <section class="panel bottom trades">
+          <header class="panel-head"><h2>模拟成交历史</h2></header><div class="compact-list empty">暂无模拟成交</div>
+        </section>
+        <section class="panel bottom coverage">
+          <header class="panel-head"><h2>数据覆盖情况</h2><a href="./data.html">查看数据</a></header>
+          <div class="compact-list empty">覆盖信息待接入</div>
+        </section>
+        <section class="panel bottom logs">
+          <header class="panel-head"><h2>系统状态</h2></header><div class="compact-list empty">状态数据待接入</div>
+        </section>
+      </div>
+      <footer>MEME SURVEILLANCE <span>前端框架</span><span>模拟交易待接入</span></footer>
+    </main>
+  </div>
+</body>
+</html>

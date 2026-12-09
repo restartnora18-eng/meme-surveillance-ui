@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creator 分析 · Meme Surveillance</title>
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="section-pages.css">
+  <script src="section-pages.js" defer></script>
+</head>
+<body data-section="creator.html">
+  <aside class="sidebar">
+    <a class="overview-brand" href="index.html" aria-label="Meme Surveillance 总览">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 4 4l5 4a14 14 0 0 1 6 0l5-4 1 8a9 9 0 0 1-18 0zm5 1h.01m8 0h.01"/></svg>
+      <span>MEME<br>SURVEILLANCE</span>
+    </a>
+    <nav class="overview-nav" data-section-nav aria-label="主导航"></nav>
+  </aside>
+  <header class="statusbar">
+    <span class="product-line">Meme Intelligence &amp; Trading Research</span>
+    <a class="muted" href="index.html">返回总览</a>
+  </header>
+  <main class="overview section-page">
+    <header class="overview-heading">
+      <div class="heading-copy">
+        <h1>Creator 分析</h1>
+        <p>发行历史与身份验证</p>
+      </div>
+      <span class="section-status">数据待接入</span>
+    </header>
+    <div class="section-grid">
+      <section class="ov-panel section-panel section-wide">
+        <header class="ov-panel-head"><h2>Creator 概览</h2></header>
+        <div class="section-tools">
+          <label>Creator 地址<input type="search" autocomplete="off" placeholder="输入 Creator 地址"></label>
+          <button type="button" data-section-action="creator-status" data-section-message="Creator 研究数据待接入。">查询</button>
+        </div>
+        <p id="creator-status" class="section-status-line" role="status">待接入来源与身份验证。</p>
+        <dl class="section-overview">
+          <div><dt>已验证关联</dt><dd>—</dd></div>
+          <div><dt>待验证关联</dt><dd>—</dd></div>
+          <div><dt>相关 Token</dt><dd>—</dd></div>
+          <div><dt>最后更新</dt><dd>—</dd></div>
+        </dl>
+      </section>
+      <section class="ov-panel section-panel">
+        <header class="ov-panel-head"><h2>发行历史</h2></header>
+        <div class="table-region">
+          <table aria-label="发行历史">
+            <thead><tr><th scope="col">Token</th><th scope="col">创建时间</th><th scope="col">创建交易</th><th scope="col">证据状态</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="4">暂无已验证的发行记录。</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="ov-panel section-panel">
+        <header class="ov-panel-head"><h2>身份与证据</h2></header>
+        <div class="table-region">
+          <table aria-label="身份与证据">
+            <thead><tr><th scope="col">身份关联</th><th scope="col">验证状态</th><th scope="col">证据来源</th><th scope="col">覆盖范围</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="4">暂无关联证据。</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Token 分析 · Meme Surveillance</title>
+  <link rel="stylesheet" href="./analysis.css">
+  <script src="./token-analysis.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="back" href="./index.html">← 返回总览</a>
+    <div><b>MEME SURVEILLANCE</b><small>Token 分析</small></div>
+    <span>数据待接入</span>
+  </header>
+  <main class="page">
+    <section class="panel hero">
+      <div>
+        <h1>代币情报 <span class="status">待接入</span></h1>
+        <div class="ca">代币 CA · —</div>
+        <div class="actions">
+          <a href="./discovery.html">打开新币发现</a>
+          <a href="./opportunities.html">打开模拟盘</a>
+        </div>
+      </div>
+      <div class="quote"><b>—</b><small>暂无成交报价</small></div>
+    </section>
+
+    <section class="panel section">
+      <h2>代币与市场行情</h2>
+      <div class="grid">
+        <div class="metric"><small>创建者地址</small><b>—</b></div>
+        <div class="metric"><small>创建者核验</small><b>待接入</b></div>
+        <div class="metric"><small>发币曲线状态</small><b>—</b></div>
+        <div class="metric"><small>DEX</small><b>—</b></div>
+        <div class="metric"><small>流动性</small><b>—</b></div>
+        <div class="metric"><small>24 小时滚动成交量</small><b>—</b></div>
+        <div class="metric"><small>买入 / 卖出次数</small><b>—</b></div>
+        <div class="metric"><small>市值 / 完全稀释估值</small><b>—</b></div>
+        <div class="metric"><small>行情观测时间</small><b>—</b></div>
+        <div class="metric"><small>交易池地址</small><b>—</b></div>
+      </div>
+    </section>
+
+    <section class="panel section wide" id="creator-intelligence">
+      <h2>Creator 情报</h2>
+      <div class="grid">
+        <div class="metric"><small>已验证发行</small><b>—</b></div>
+        <div class="metric"><small>候选发行</small><b>—</b></div>
+        <div class="metric"><small>已观测发行</small><b>—</b></div>
+        <div class="metric"><small>历史覆盖范围</small><b>—</b></div>
+      </div>
+      <p class="notice">创建者与历史发行数据待接入。 <a href="./creator.html">打开 Creator 分析</a></p>
+    </section>
+
+    <section class="panel section pools">
+      <h2>DEX 交易池</h2>
+      <div class="tablewrap" tabindex="0" aria-label="交易池列表">
+        <table>
+          <thead><tr><th>交易池地址</th><th>DEX</th><th>代币侧</th><th>美元价格</th><th>流动性</th><th>24 小时成交量</th><th>买入 / 卖出次数</th><th>观测时间</th></tr></thead>
+          <tbody><tr><td colspan="8">暂无交易池快照</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel section score">
+      <h2>潜力与风险</h2>
+      <div class="scorecard"><b>潜力 · —</b><small>评分待接入</small></div>
+      <div class="scorecard"><b>风险 · —</b><small>风险等级待接入</small></div>
+      <div class="listrow"><span>数据完整度</span><b class="unknown">—</b></div>
+    </section>
+
+    <section class="panel section wide">
+      <h2>代币生命周期</h2>
+      <div class="time-filter" role="group" aria-label="观测区间">
+        <button type="button" aria-pressed="true">1h</button>
+        <button type="button" aria-pressed="false">6h</button>
+        <button type="button" aria-pressed="false">24h</button>
+        <button type="button" aria-pressed="false">7d</button>
+        <button type="button" aria-pressed="false">30d</button>
+      </div>
+      <p class="notice" id="rangeState" role="status">1h · 暂无观测序列</p>
+      <div class="tablewrap" tabindex="0" aria-label="发币曲线观测列表">
+        <table>
+          <thead><tr><th>观测时间</th><th>区块位置</th><th>曲线状态</th><th>隐含基准价格</th><th>隐含美元价格</th></tr></thead>
+          <tbody><tr><td colspan="5">暂无发币曲线快照</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel section" id="wallet-intelligence">
+      <h2>关联钱包与 Smart Money</h2>
+      <p class="notice">关联钱包与交易证据待接入。 <a href="./wallets.html">打开钱包分析</a></p>
+    </section>
+
+    <footer>MEME SURVEILLANCE · 前端框架</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>系统设置 · Meme Surveillance</title>
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="section-pages.css">
+  <script src="section-pages.js" defer></script>
+</head>
+<body data-section="settings.html">
+  <aside class="sidebar">
+    <a class="overview-brand" href="index.html" aria-label="Meme Surveillance 总览">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 4 4l5 4a14 14 0 0 1 6 0l5-4 1 8a9 9 0 0 1-18 0zm5 1h.01m8 0h.01"/></svg>
+      <span>MEME<br>SURVEILLANCE</span>
+    </a>
+    <nav class="overview-nav" data-section-nav aria-label="主导航"></nav>
+  </aside>
+  <header class="statusbar">
+    <span class="product-line">Meme Intelligence &amp; Trading Research</span>
+    <a class="muted" href="index.html">返回总览</a>
+  </header>
+  <main class="overview section-page">
+    <header class="overview-heading">
+      <div class="heading-copy">
+        <h1>系统设置</h1>
+        <p>显示、模拟交易与数据接入</p>
+      </div>
+      <span class="section-status">前端框架</span>
+    </header>
+    <div class="section-grid">
+      <section class="ov-panel section-panel section-wide">
+        <header class="ov-panel-head"><h2>显示设置</h2></header>
+        <div class="section-settings">
+          <label>显示语言<select><option>简体中文</option></select></label>
+          <label>显示密度<select data-section-density><option value="compact">紧凑</option><option value="comfortable">宽松</option></select></label>
+        </div>
+        <p id="settings-status" class="section-status-line" role="status">显示密度可在当前页面预览。</p>
+      </section>
+      <section class="ov-panel section-panel">
+        <header class="ov-panel-head"><h2>模拟交易设置</h2></header>
+        <div class="table-region">
+          <table aria-label="模拟交易设置">
+            <thead><tr><th scope="col">设置项</th><th scope="col">当前值</th><th scope="col">状态</th></tr></thead>
+            <tbody><tr><td>记账单位</td><td>—</td><td>待设置</td></tr><tr><td>默认委托金额</td><td>—</td><td>待设置</td></tr><tr><td>手续费</td><td>—</td><td>待设置</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="ov-panel section-panel">
+        <header class="ov-panel-head"><h2>数据接入设置</h2></header>
+        <div class="table-region">
+          <table aria-label="数据接入设置">
+            <thead><tr><th scope="col">功能</th><th scope="col">状态</th></tr></thead>
+            <tbody><tr><td>数据读取</td><td>待接入</td></tr><tr><td>实时更新</td><td>待接入</td></tr><tr><td>通知</td><td>待接入</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

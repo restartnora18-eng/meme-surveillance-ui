@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>数据管理 · Meme Surveillance</title>
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="section-pages.css">
+  <script src="section-pages.js" defer></script>
+</head>
+<body data-section="data.html">
+  <aside class="sidebar">
+    <a class="overview-brand" href="index.html" aria-label="Meme Surveillance 总览">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 4 4l5 4a14 14 0 0 1 6 0l5-4 1 8a9 9 0 0 1-18 0zm5 1h.01m8 0h.01"/></svg>
+      <span>MEME<br>SURVEILLANCE</span>
+    </a>
+    <nav class="overview-nav" data-section-nav aria-label="主导航"></nav>
+  </aside>
+  <header class="statusbar">
+    <span class="product-line">Meme Intelligence &amp; Trading Research</span>
+    <a class="muted" href="index.html">返回总览</a>
+  </header>
+  <main class="overview section-page">
+    <header class="overview-heading">
+      <div class="heading-copy">
+        <h1>数据管理</h1>
+        <p>来源、覆盖范围与验证进度</p>
+      </div>
+      <span class="section-status">数据待接入</span>
+    </header>
+    <div class="section-grid">
+      <section class="ov-panel section-panel section-wide">
+        <header class="ov-panel-head"><h2>数据来源</h2></header>
+        <div class="section-tools">
+          <button type="button" data-section-action="data-status" data-section-message="当前未配置已连接的来源。">检查来源状态</button>
+        </div>
+        <p id="data-status" class="section-status-line" role="status">可在此查看来源、完整性和更新进度。</p>
+        <div class="table-region">
+          <table aria-label="数据来源">
+            <thead><tr><th scope="col">来源</th><th scope="col">状态</th><th scope="col">最后更新</th></tr></thead>
+            <tbody><tr><td>新币发现</td><td>待接入</td><td>—</td></tr><tr><td>创建者与钱包证据</td><td>待接入</td><td>—</td></tr><tr><td>行情与交易池</td><td>待接入</td><td>—</td></tr><tr><td>模拟成交资料</td><td>待接入</td><td>—</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="ov-panel section-panel">
+        <header class="ov-panel-head"><h2>数据完整性</h2></header>
+        <div class="table-region">
+          <table aria-label="数据完整性">
+            <thead><tr><th scope="col">数据集</th><th scope="col">覆盖范围</th><th scope="col">缺失记录</th><th scope="col">验证状态</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="4">暂无数据可验证。</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="ov-panel section-panel">
+        <header class="ov-panel-head"><h2>操作记录</h2></header>
+        <div class="table-region">
+          <table aria-label="数据管理操作记录">
+            <thead><tr><th scope="col">操作</th><th scope="col">范围</th><th scope="col">结果</th><th scope="col">时间</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="4">暂无操作记录。</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

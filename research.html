@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>研究实验室 · Meme Surveillance</title>
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="section-pages.css">
+  <script src="section-pages.js" defer></script>
+</head>
+<body data-section="research.html">
+  <aside class="sidebar">
+    <a class="overview-brand" href="index.html" aria-label="Meme Surveillance 总览">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 4 4l5 4a14 14 0 0 1 6 0l5-4 1 8a9 9 0 0 1-18 0zm5 1h.01m8 0h.01"/></svg>
+      <span>MEME<br>SURVEILLANCE</span>
+    </a>
+    <nav class="overview-nav" data-section-nav aria-label="主导航"></nav>
+  </aside>
+  <header class="statusbar">
+    <span class="product-line">Meme Intelligence &amp; Trading Research</span>
+    <a class="muted" href="index.html">返回总览</a>
+  </header>
+  <main class="overview section-page">
+    <header class="overview-heading">
+      <div class="heading-copy">
+        <h1>研究实验室</h1>
+        <p>管理研究主题、证据与假设</p>
+      </div>
+      <span class="section-status">数据待接入</span>
+    </header>
+    <div class="section-grid">
+      <section class="ov-panel section-panel section-wide">
+        <header class="ov-panel-head"><h2>研究工作台</h2></header>
+        <div class="section-tools">
+          <label>研究主题<input type="search" autocomplete="off" placeholder="输入要查找的主题"></label>
+          <button type="button" data-section-action="research-status" data-section-message="暂无已接入的研究项目。">查找</button>
+        </div>
+        <p id="research-status" class="section-status-line" role="status">暂无待处理的研究条目。</p>
+        <div class="table-region">
+          <table aria-label="研究项目">
+            <thead><tr><th scope="col">项目</th><th scope="col">研究方向</th><th scope="col">材料状态</th><th scope="col">更新时间</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="4">暂无研究项目。</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="ov-panel section-panel">
+        <header class="ov-panel-head"><h2>证据清单</h2></header>
+        <div class="table-region">
+          <table aria-label="证据清单">
+            <thead><tr><th scope="col">材料</th><th scope="col">证据来源</th><th scope="col">覆盖范围</th><th scope="col">验证状态</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="4">暂无研究材料。</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="ov-panel section-panel">
+        <header class="ov-panel-head"><h2>假设与结论</h2></header>
+        <div class="table-region">
+          <table aria-label="假设与结论">
+            <thead><tr><th scope="col">假设</th><th scope="col">所需数据</th><th scope="col">验证进展</th><th scope="col">结论</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="4">暂无研究假设。</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

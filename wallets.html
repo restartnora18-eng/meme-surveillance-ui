@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>钱包分析 · Meme Surveillance</title>
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="section-pages.css">
+  <script src="section-pages.js" defer></script>
+</head>
+<body data-section="wallets.html">
+  <aside class="sidebar">
+    <a class="overview-brand" href="index.html" aria-label="Meme Surveillance 总览">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 4 4l5 4a14 14 0 0 1 6 0l5-4 1 8a9 9 0 0 1-18 0zm5 1h.01m8 0h.01"/></svg>
+      <span>MEME<br>SURVEILLANCE</span>
+    </a>
+    <nav class="overview-nav" data-section-nav aria-label="主导航"></nav>
+  </aside>
+  <header class="statusbar">
+    <span class="product-line">Meme Intelligence &amp; Trading Research</span>
+    <a class="muted" href="index.html">返回总览</a>
+  </header>
+  <main class="overview section-page">
+    <header class="overview-heading">
+      <div class="heading-copy">
+        <h1>钱包分析</h1>
+        <p>链上活动、持仓和 Smart Money 观察</p>
+      </div>
+      <span class="section-status">数据待接入</span>
+    </header>
+    <div class="section-grid">
+      <section class="ov-panel section-panel section-wide">
+        <header class="ov-panel-head"><h2>钱包概览</h2></header>
+        <div class="section-tools">
+          <label>钱包地址<input type="search" autocomplete="off" placeholder="输入钱包地址"></label>
+          <button type="button" data-section-action="wallet-status" data-section-message="钱包观测数据待接入。">查询</button>
+        </div>
+        <p id="wallet-status" class="section-status-line" role="status">待接入钱包活动与持仓来源。</p>
+        <dl class="section-overview">
+          <div><dt>观察活动</dt><dd>—</dd></div>
+          <div><dt>涉及代币</dt><dd>—</dd></div>
+          <div><dt>净流入</dt><dd>—</dd></div>
+          <div><dt>最后活动</dt><dd>—</dd></div>
+        </dl>
+      </section>
+      <section class="ov-panel section-panel section-wide">
+        <header class="ov-panel-head"><h2>钱包明细</h2></header>
+        <div class="section-tools" data-section-switcher role="group" aria-label="钱包明细">
+          <button type="button" aria-pressed="true" aria-controls="wallet-trades" data-section-view="wallet-trades">活动</button>
+          <button type="button" aria-pressed="false" aria-controls="wallet-assets" data-section-view="wallet-assets">持仓</button>
+        </div>
+        <div id="wallet-trades"><div class="table-region">
+          <table aria-label="钱包活动">
+            <thead><tr><th scope="col">时间</th><th scope="col">方向</th><th scope="col">Token</th><th scope="col">数量</th><th scope="col">来源</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="5">暂无钱包活动。</td></tr></tbody>
+          </table>
+        </div></div>
+        <div id="wallet-assets" hidden><div class="table-region">
+          <table aria-label="钱包持仓">
+            <thead><tr><th scope="col">Token</th><th scope="col">持仓数量</th><th scope="col">估值</th><th scope="col">观察时间</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="4">暂无持仓数据。</td></tr></tbody>
+          </table>
+        </div></div>
+      </section>
+      <section class="ov-panel section-panel section-wide">
+        <header class="ov-panel-head"><h2>Smart Money 观察</h2></header>
+        <div class="table-region">
+          <table aria-label="Smart Money 观察">
+            <thead><tr><th scope="col">钱包</th><th scope="col">买入</th><th scope="col">卖出</th><th scope="col">净流入</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="4">暂无 Smart Money 观察记录。</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

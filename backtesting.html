@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>策略回测 · Meme Surveillance</title>
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="section-pages.css">
+  <script src="section-pages.js" defer></script>
+</head>
+<body data-section="backtesting.html">
+  <aside class="sidebar">
+    <a class="overview-brand" href="index.html" aria-label="Meme Surveillance 总览">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 4 4l5 4a14 14 0 0 1 6 0l5-4 1 8a9 9 0 0 1-18 0zm5 1h.01m8 0h.01"/></svg>
+      <span>MEME<br>SURVEILLANCE</span>
+    </a>
+    <nav class="overview-nav" data-section-nav aria-label="主导航"></nav>
+  </aside>
+  <header class="statusbar">
+    <span class="product-line">Meme Intelligence &amp; Trading Research</span>
+    <a class="muted" href="index.html">返回总览</a>
+  </header>
+  <main class="overview section-page">
+    <header class="overview-heading">
+      <div class="heading-copy">
+        <h1>策略回测</h1>
+        <p>配置策略，查看运行结果</p>
+      </div>
+      <span class="section-status">数据待接入</span>
+    </header>
+    <div class="section-grid">
+      <section class="ov-panel section-panel section-wide">
+        <header class="ov-panel-head"><h2>回测配置</h2></header>
+        <div class="section-tools">
+          <label>策略<select><option>待接入策略</option></select></label>
+          <label>观察范围<select><option>近 7 天</option><option>近 30 天</option><option>近 90 天</option></select></label>
+          <button type="button" data-section-action="backtest-status" data-section-message="策略与历史行情接入后可运行回测。">检查回测条件</button>
+        </div>
+        <p id="backtest-status" class="section-status-line" role="status">暂无可运行的回测任务。</p>
+        <dl class="section-overview">
+          <div><dt>累计收益</dt><dd>—</dd></div>
+          <div><dt>最大回撤</dt><dd>—</dd></div>
+          <div><dt>胜率</dt><dd>—</dd></div>
+          <div><dt>成交次数</dt><dd>—</dd></div>
+        </dl>
+      </section>
+      <section class="ov-panel section-panel">
+        <header class="ov-panel-head"><h2>资产曲线</h2></header>
+        <figure class="section-chart">
+          <figcaption>等待可用的回测结果。</figcaption>
+          <svg viewBox="0 0 680 180" preserveAspectRatio="none" role="img" aria-label="等待可用的回测结果。">
+            <path class="section-gridlines" fill="none" d="M28 20h628M28 54h628m-628 34h628m-628 34h628M134 20v136m104-136v136m104-136v136m104-136v136m104-136v136m106-136v136" />
+            <path class="section-axis" fill="none" d="M28 20v136h628" />
+          </svg>
+        </figure>
+      </section>
+      <section class="ov-panel section-panel">
+        <header class="ov-panel-head"><h2>回测记录</h2></header>
+        <div class="table-region">
+          <table aria-label="回测记录">
+            <thead><tr><th scope="col">策略</th><th scope="col">时间范围</th><th scope="col">结果状态</th><th scope="col">完成时间</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="4">暂无回测记录。</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="ov-panel section-panel section-wide">
+        <header class="ov-panel-head"><h2>模拟成交明细</h2></header>
+        <div class="table-region">
+          <table aria-label="回测模拟成交明细">
+            <thead><tr><th scope="col">时间</th><th scope="col">Token</th><th scope="col">方向</th><th scope="col">模拟价格</th><th scope="col">数量</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="5">暂无模拟成交。</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

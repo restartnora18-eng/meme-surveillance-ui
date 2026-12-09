@@ -1,0 +1,90 @@
+.opportunity-top { grid-template-columns: 200px 1fr auto; }
+.opportunity-top h1 { margin: 0; padding: 0 12px; font-size: 17px; letter-spacing: .06em; }
+.local-controls { display: flex; align-items: center; gap: 10px; padding: 0 12px; color: #9aa5bb; }
+.opportunity-board {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 8px;
+}
+.opportunity-panel { display: flex; flex-direction: column; height: clamp(306px, 43vh, 470px); }
+.opportunity-panel .panel-head { gap: 8px; flex: none; }
+.opportunity-panel h2 { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .06em; }
+.opportunities .signal { color: var(--gold); }
+.op-panel-tools, .op-pagination {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--line);
+  flex: none;
+}
+.op-pagination { justify-content: space-between; border: 0; border-top: 1px solid var(--line); color: #9aa5bb; }
+.opportunities button, .opportunities select, .opportunities input {
+  font: inherit;
+  color: var(--text);
+  background: #0b0e15;
+  border: 1px solid #343c50;
+  border-radius: 3px;
+  padding: 4px 8px;
+  min-height: 25px;
+}
+.opportunities button, .opportunities select { cursor: pointer; }
+.opportunities button:disabled { color: var(--muted); cursor: default; }
+.opportunities :is(a, button, input, select, [tabindex]):focus-visible {
+  outline: 1px solid var(--blue);
+  outline-offset: 2px;
+}
+.opportunities .op-panel-tools input { min-width: 0; width: 190px; }
+.opportunities .op-table-scroll { overflow: auto; flex: 1; min-height: 0; }
+.opportunities table { font-size: 11px; font-variant-numeric: tabular-nums; }
+.opportunities th { color: #9ba8bf; z-index: 1; }
+.opportunities th, .opportunities td { padding: 8px; }
+.opportunities tbody tr { cursor: default; }
+.opportunities tbody tr:focus-within { background: #1a2231; }
+.opportunities .op-empty { color: #9ba8bf; padding: 20px 12px; font-size: 11px; white-space: normal; }
+.opportunities .op-link, .opportunities footer a { color: #9bcaff; text-decoration: none; }
+.opportunities .op-link:hover, .opportunities footer a:hover { text-decoration: underline; }
+.op-address-cell { display: inline-flex; align-items: center; gap: 6px; }
+.opportunities button.copy-address { min-height: 22px; padding: 2px 5px; color: #aeb8cb; font-size: 10px; }
+.opportunities .positive { color: var(--green); }
+.opportunities .negative { color: var(--red); }
+.opportunities .neutral { color: #98a3b8; }
+.op-account {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  gap: 1px;
+  background: var(--line);
+}
+.op-account div { padding: 8px 10px; background: var(--panel); }
+.op-account dt { margin-bottom: 2px; color: #a1abc0; }
+.op-account dd { margin: 0; font-size: 14px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.chart-tools { justify-content: space-between; color: #a1abc0; }
+.equity-chart {
+  margin: 0;
+  display: flex;
+  flex: 1;
+  min-height: 135px;
+  flex-direction: column;
+  background: repeating-linear-gradient(0deg, transparent, transparent 29px, #2b324333 30px);
+}
+.equity-chart canvas { display: block; flex: 1; min-height: 0; width: 100%; }
+.equity-chart canvas[hidden] { display: none; }
+.opportunities .equity-chart figcaption { padding: 5px 10px 8px; }
+.equity-chart canvas[hidden] + figcaption { margin: auto; text-align: center; }
+.pnl-tools { justify-content: space-between; flex-wrap: wrap; }
+.pnl-views { display: flex; gap: 4px; }
+.pnl-views button[aria-pressed="true"] { color: #a6d5ff; background: #1d2637; border-color: #465977; }
+.opportunities footer { min-height: 30px; height: auto; flex-wrap: wrap; font-size: 10px; }
+#copyStatus { color: var(--green); }
+@media (max-width: 760px) {
+  .opportunity-board { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .opportunity-top { grid-template-columns: 1fr; padding-bottom: 8px; }
+  .local-controls { margin-top: 4px; }
+  .opportunity-panel { height: 330px; }
+  .opportunities .account-history { height: 365px; }
+  .opportunities .op-panel-tools input { width: auto; flex: 1; }
+}

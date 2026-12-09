@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>行情数据 · Meme Surveillance</title>
+  <link rel="stylesheet" href="overview.css">
+  <link rel="stylesheet" href="section-pages.css">
+  <script src="section-pages.js" defer></script>
+</head>
+<body data-section="market.html">
+  <aside class="sidebar">
+    <a class="overview-brand" href="index.html" aria-label="Meme Surveillance 总览">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 4 4l5 4a14 14 0 0 1 6 0l5-4 1 8a9 9 0 0 1-18 0zm5 1h.01m8 0h.01"/></svg>
+      <span>MEME<br>SURVEILLANCE</span>
+    </a>
+    <nav class="overview-nav" data-section-nav aria-label="主导航"></nav>
+  </aside>
+  <header class="statusbar">
+    <span class="product-line">Meme Intelligence &amp; Trading Research</span>
+    <a class="muted" href="index.html">返回总览</a>
+  </header>
+  <main class="overview section-page">
+    <header class="overview-heading">
+      <div class="heading-copy">
+        <h1>行情数据</h1>
+        <p>价格、交易池和曲线行情</p>
+      </div>
+      <span class="section-status">数据待接入</span>
+    </header>
+    <div class="section-grid">
+      <section class="ov-panel section-panel section-wide">
+        <header class="ov-panel-head"><h2>价格与成交量</h2></header>
+        <div class="section-tools" data-section-switcher role="group" aria-label="图表周期">
+          <button type="button" aria-pressed="false" aria-controls="market-five" data-section-view="market-five">5m</button>
+          <button type="button" aria-pressed="true" aria-controls="market-hour" data-section-view="market-hour">1h</button>
+          <button type="button" aria-pressed="false" aria-controls="market-day" data-section-view="market-day">24h</button>
+        </div>
+        <div id="market-five" hidden><figure class="section-chart">
+          <figcaption>5 分钟 K 线待接入。</figcaption>
+          <svg viewBox="0 0 680 180" preserveAspectRatio="none" role="img" aria-label="5 分钟 K 线待接入。">
+            <path class="section-gridlines" fill="none" d="M28 20h628M28 54h628m-628 34h628m-628 34h628M134 20v136m104-136v136m104-136v136m104-136v136m104-136v136m106-136v136" />
+            <path class="section-axis" fill="none" d="M28 20v136h628" />
+          </svg>
+        </figure></div>
+        <div id="market-hour"><figure class="section-chart">
+          <figcaption>1 小时 K 线待接入。</figcaption>
+          <svg viewBox="0 0 680 180" preserveAspectRatio="none" role="img" aria-label="1 小时 K 线待接入。">
+            <path class="section-gridlines" fill="none" d="M28 20h628M28 54h628m-628 34h628m-628 34h628M134 20v136m104-136v136m104-136v136m104-136v136m104-136v136m106-136v136" />
+            <path class="section-axis" fill="none" d="M28 20v136h628" />
+          </svg>
+        </figure></div>
+        <div id="market-day" hidden><figure class="section-chart">
+          <figcaption>24 小时 K 线待接入。</figcaption>
+          <svg viewBox="0 0 680 180" preserveAspectRatio="none" role="img" aria-label="24 小时 K 线待接入。">
+            <path class="section-gridlines" fill="none" d="M28 20h628M28 54h628m-628 34h628m-628 34h628M134 20v136m104-136v136m104-136v136m104-136v136m104-136v136m106-136v136" />
+            <path class="section-axis" fill="none" d="M28 20v136h628" />
+          </svg>
+        </figure></div>
+      </section>
+      <section class="ov-panel section-panel">
+        <header class="ov-panel-head"><h2>交易池行情</h2></header>
+        <div class="table-region">
+          <table aria-label="交易池行情">
+            <thead><tr><th scope="col">Token</th><th scope="col">交易池</th><th scope="col">价格</th><th scope="col">成交量</th><th scope="col">观察时间</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="5">暂无交易池报价。</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="ov-panel section-panel">
+        <header class="ov-panel-head"><h2>曲线行情</h2></header>
+        <div class="table-region">
+          <table aria-label="曲线行情">
+            <thead><tr><th scope="col">Token</th><th scope="col">曲线状态</th><th scope="col">隐含价格</th><th scope="col">报价来源</th><th scope="col">观察时间</th></tr></thead>
+            <tbody><tr class="empty-row"><td colspan="5">暂无曲线报价。</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
